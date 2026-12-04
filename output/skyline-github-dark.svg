@@ -1804,6 +1804,9 @@
 <g class="cube" style="animation-delay:1.454s">
 <polygon points="566.24,349.82 577.03,355.08 566.24,360.34 555.45,355.08" fill="#161b22"/>
 </g>
+<g class="cube" style="animation-delay:1.454s">
+<polygon points="591.41,349.82 602.19,355.08 591.41,360.34 580.62,355.08" fill="#161b22"/>
+</g>
 <rect class="spark" x="501.14" y="298.42" width="1.55" height="1.55" fill="#39d353" transform="rotate(45 501.92 299.19)" style="animation-delay:5.14s"/>
 <rect class="spark" x="498.94" y="298.23" width="1.94" height="1.94" fill="#39d353" transform="rotate(45 499.90 299.19)" style="animation-delay:5.92s"/>
 <rect class="spark" x="586.92" y="279.83" width="1.91" height="1.91" fill="#39d353" transform="rotate(45 587.87 280.78)" style="animation-delay:2.93s"/>
@@ -1865,5 +1868,5 @@
 <rect x="-24.08" y="370.531763302825" width="9" height="9" rx="2" fill="#39d353" stroke="#30363d" stroke-width=".5"/>
 <text x="-9.08" y="378.53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="start" >More</text>
 </g>
-<text x="23.92" y="378.53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="start" class="fade" style="animation-delay:1.5s">152 active days · updated Dec 3, 2026</text>
+<text x="23.92" y="378.53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="start" class="fade" style="animation-delay:1.5s">152 active days · updated Dec 4, 2026</text>
 </svg>
